@@ -1,7 +1,7 @@
 # 🤖 Embodied Navigation Papers (2024–Now)
 
 > Auto-updated daily via GitHub Actions.  
-> **Total papers: 1772** | Last updated: **2026-11-28 12:46 UTC**
+> **Total papers: 1772** | Last updated: **2026-11-29 13:01 UTC**
 
 | Title | Authors | Code | Date |
 |-------|---------|------|------|
